@@ -1,0 +1,140 @@
+body{
+    background-color: #DECDAC;
+    font-family: cursive;
+}
+
+.popup-container{
+    position: fixed;
+    inset: 0;
+}
+
+
+.popup{
+    position: absolute;
+    height: 300px;
+    width: 500px;
+    border-radius: 16px;
+    background-color: #fff;
+    box-shadow: 0 8px 4px 2px rgba(0, 0, 0, 0.3);
+    padding: 8px;
+    transition: all 0.2s ease-in-out;
+    inset: 0;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translate(-50%, -50%), scale(0);
+    inset: 0;
+    margin: auto;
+    
+}
+
+.popup2{
+    height: 300px;
+    width: 500px;
+    border-radius: 16px;
+    background-color: #fff;
+    box-shadow: 0 8px 4px 2px rgba(0, 0, 0, 0.3);
+    padding: 8px;
+    transition: all 0.2s ease-in-out;
+    position: absolute;
+    transform: translate(-50%, -50%) scale(0);
+    left: 50%;
+    top: 50%;
+}
+
+.data-div{
+    display: flex;
+}
+
+.popup2 img{
+    width: 213px;
+    height: 180px;
+}
+
+.popup2 p{
+    font-size: 16px;
+}
+
+.input-div{
+    height: 56px;
+    width: 100%;
+    background-color: #EEE8DD;
+    border-radius: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+
+.input-div input{
+    width: 70%;
+    height: 26px;
+    background: transparent;
+    border: none;
+    outline: none;
+    padding-left: 10px;
+}
+
+
+.input-div button{
+    height: 56px;
+    width: 40%;
+    background-color: #EBBF53;
+    border: none;
+    border-radius: 28px;
+    cursor: pointer;
+}
+
+.popup2.show-popup{
+    display: block;
+    transform: scale(1);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.popup2.popup2.show-popup .popup{
+    display: none;
+}
+
+.popup2.show-popup .popup-container{
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+
+.close-icon{
+    font-size: 48px;
+    font-weight: 700;
+    position: absolute;
+    top: 4px;
+    right: 16px;
+    cursor: pointer;
+    font-family: serif;
+}
+
+
+.button-div{
+    height: 63px;
+    width: 285px;
+    border-radius: 31px;
+    background-color: #EBBF53;
+    text-align: center;
+    cursor: pointer;
+}
+
+.button-div p{
+    color: #FEFAF3;
+    font-family: serif;
+    font-size: 20px;
+}
+
+
+@media (max-width:560px)
+{
+    .popup,.popup2{
+        width: 400px;
+        height: 400px;
+    }
+}
